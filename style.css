@@ -1,3 +1,5 @@
+/* 그리운 송글손글 흘림: 글꼴 파일을 고치면 안 되므로 원본 그대로 쓴다 (griun.co.kr) */
+@font-face{font-family:Hand;src:url(font/GriunXHangeul_SongleSongeulHeullim-Rg.ttf);font-display:block}
 @font-face{font-family:Pretendard;src:url(font/Pretendard-Regular.subset.woff2);font-weight:400;font-display:swap}@font-face{font-family:Pretendard;src:url(font/Pretendard-Medium.subset.woff2);font-weight:500;font-display:swap}
 /* 간격은 --m(바깥 여백)·--g(칸 사이)·--top(본문 시작) 셋으로만. 단위(rem)는 화면 크기를 따라 커져서 어느 모니터에서도 같은 비율로 보인다 */
 :root{--m:1.5rem;--g:1.5rem;--top:6rem;--bg:#ededec;--frame:#e2e2e0;--ink:#161616;--sub:#686866}
@@ -43,3 +45,14 @@ body:is([data-view=work],[data-view=statement],[data-view=about]) #page{padding-
 .pn a,.ab a,summary{position:relative}.pn a::after,.ab a::after,summary::after{content:"";position:absolute;inset:-.6875rem -.5rem}
 @media(max-width:350px){html[lang=en] #top nav{font-size:.8125rem;letter-spacing:-.02em}html[lang=en] #top nav a{padding-left:.3125rem;padding-right:.3125rem}html[lang=en] #top{padding-left:.6875rem;padding-right:0}html[lang=en] #top .name{padding-left:.3125rem}#top nav{font-size:.875rem}}
 @media(max-height:559px){.slide p{max-width:1.25rem;line-height:1.25rem}}
+
+/* 손글씨: 이름에만 */
+#top .name{font-family:Hand,Pretendard,"Malgun Gothic",sans-serif;font-weight:400;letter-spacing:0}
+#top .name{font-size:2rem;line-height:1.375rem;white-space:nowrap;transform:translateY(.125rem)}
+/* 크게 보기 */
+.z{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.p2 .z{margin-top:var(--g)}.p2 .z img{margin-top:0}
+#zoom{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--bg);color:var(--ink);overflow:hidden}#zoom::backdrop{background:var(--bg)}
+.sq{position:absolute;inset:3.5rem var(--m) 4.75rem;cursor:zoom-out}.sq img{position:absolute;max-width:none}
+#zoom button{font:inherit;font-weight:500;color:inherit;background:none;border:0;padding:.625rem;cursor:pointer}#zoom .x{position:absolute;top:.875rem;right:calc(var(--m) - .625rem)}
+.bt{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;min-height:3.75rem;padding:0 calc(var(--m) - .625rem) 0 var(--m);background:var(--bg);font-size:.875rem;line-height:1.25rem}#zoom .x{background:var(--bg)}.pp{white-space:nowrap}.one .pp{display:none}
+@media(max-width:800px){#top .name{font-size:1.625rem}#zoom .x{top:.625rem}}

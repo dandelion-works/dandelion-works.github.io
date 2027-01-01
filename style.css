@@ -25,7 +25,7 @@ body[data-view=work] #page{padding-bottom:var(--m)}
 /* 작가노트, 소개 */
 .st,.ab{max-width:36em;margin-left:calc(25% + var(--g)/4);margin-top:-7px}.st p+p{margin-top:26px}.ab dl{margin:36px 0}.ab dt{margin-top:16px;font-weight:500}.ab a{text-decoration:underline;text-underline-offset:4px}
 /* 메인 */
-#home{position:fixed;inset:0;overflow:hidden;cursor:pointer}body[data-view=home]{overflow:hidden}
+#home{touch-action:pan-y;-webkit-tap-highlight-color:transparent;position:fixed;inset:0;overflow:hidden;cursor:pointer}body[data-view=home]{overflow:hidden}
 .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s .35s}.slide.on{opacity:1;visibility:visible;transition:opacity .5s ease .2s,visibility 0s .2s}
 .slide img{position:absolute;max-width:none}.slide p{position:absolute;left:var(--m);bottom:44px}.slide b{font-weight:500}
 #bar{position:absolute;left:var(--m);right:var(--m);bottom:10px;display:flex;gap:4px}#bar button{flex:1;height:26px;padding:12px 0;border:0;background:linear-gradient(#c4c4c2,#c4c4c2) center/100% 2px no-repeat;cursor:pointer}#bar i{display:block;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:0 50%}
@@ -36,3 +36,7 @@ body[data-view=work] #page{padding-bottom:var(--m)}
 .ex{margin-bottom:88px}.et{position:static;max-width:none;margin:0 0 24px}.et .m{margin-top:2px}.tx{margin-top:16px}.ph div{display:grid}.ph img{width:100%}.st,.ab{margin-left:0}
 #bar{gap:3px}}
 @media(max-width:480px){#top a{padding:9px 7px}#top{padding:10px 9px}html[lang=en] #top{flex-wrap:wrap;padding-top:6px}html[lang=en] #top nav{width:100%;font-size:14px}html[lang=en] #top .name{padding-bottom:2px}html[lang=en] #top nav a{padding-top:4px}html[lang=en]{--top:98px}}
+/* 손가락으로 누르기 쉽게: 보이는 자리는 그대로 두고 누르는 영역만 넓힌다 */
+.pn a,.ab a,summary{position:relative}.pn a::after,.ab a::after,summary::after{content:"";position:absolute;inset:-11px -8px}
+@media(max-width:350px){html[lang=en] #top nav{font-size:13px;letter-spacing:-.02em}html[lang=en] #top nav a{padding-left:5px;padding-right:5px}html[lang=en] #top{padding-left:11px;padding-right:0}html[lang=en] #top .name{padding-left:5px}#top nav{font-size:14px}}
+@media(max-height:559px){.slide p{max-width:164px;line-height:20px}}

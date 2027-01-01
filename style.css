@@ -49,10 +49,4 @@ body:is([data-view=work],[data-view=statement],[data-view=about]) #page{padding-
 /* 손글씨: 이름에만 */
 #top .name{font-family:Hand,Pretendard,"Malgun Gothic",sans-serif;font-weight:400;letter-spacing:0}
 #top .name{font-size:2rem;line-height:1.375rem;white-space:nowrap;transform:translateY(.125rem)}
-/* 크게 보기 */
-.z{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.p2 .z{margin-top:var(--g)}.p2 .z img{margin-top:0}
-#zoom{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--bg);color:var(--ink);overflow:hidden}#zoom::backdrop{background:var(--bg)}
-.sq{position:absolute;inset:3.5rem var(--m) 4.75rem;cursor:zoom-out}.sq img{position:absolute;max-width:none}
-#zoom button{font:inherit;font-weight:500;color:inherit;background:none;border:0;padding:.625rem;cursor:pointer}#zoom .x{position:absolute;top:.875rem;right:calc(var(--m) - .625rem)}
-.bt{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;min-height:3.75rem;padding:0 calc(var(--m) - .625rem) 0 var(--m);background:var(--bg);font-size:.875rem;line-height:1.25rem}#zoom .x{background:var(--bg)}.pp{white-space:nowrap}.one .pp{display:none}
-@media(max-width:800px){#top .name{font-size:1.625rem}#zoom .x{top:.625rem}}
+@media(max-width:800px){#top .name{font-size:1.625rem}}
